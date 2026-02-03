@@ -1,0 +1,49 @@
+/* J Kings Beta Contractors Ltd - Custom Branding Only */
+/* Minimal changes to affect ONLY colors as per user request to maintain original layout */
+
+:root {
+    --jk-primary-green: #6B9B37;
+    --jk-primary-teal: #164F5F;
+    --jk-grass-green: #8FBE3D;
+    --jk-light-bg: #F5F9F0;
+    --jk-white: #FFFFFF;
+}
+
+/* Color Brand Overrides */
+.btn-default {
+    background-color: var(--jk-primary-green) !important;
+    border-color: var(--jk-primary-green) !important;
+}
+
+.btn-default:hover {
+    background-color: var(--jk-primary-teal) !important;
+    border-color: var(--jk-primary-teal) !important;
+}
+
+.btn-highlighted {
+    background-color: var(--jk-primary-teal) !important;
+    border-color: var(--jk-primary-teal) !important;
+}
+
+.btn-highlighted:hover {
+    background-color: var(--jk-primary-green) !important;
+    border-color: var(--jk-primary-green) !important;
+}
+
+.section-title h3 {
+    color: var(--jk-primary-green) !important;
+}
+
+.main-footer {
+    background-color: var(--jk-primary-teal) !important;
+}
+
+/* Ensure Logo Visibility */
+.navbar-brand img {
+    max-height: 60px;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}

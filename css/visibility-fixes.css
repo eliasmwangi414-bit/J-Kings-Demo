@@ -1,0 +1,40 @@
+/* J Kings Beta - Brand Color Fixes */
+/* Minimal color overrides to match business branding without breaking original template visibility logic */
+
+/* Update navigation hover state to brand green */
+.navbar-nav .nav-link:hover {
+    color: #6B9B37 !important;
+}
+
+/* Ensure Logo is well sized */
+.navbar-brand img {
+    max-height: 60px;
+    width: auto;
+}
+
+/* Brand green for small headings */
+.section-title h3 {
+    color: #6B9B37 !important;
+}
+
+/* Footer background to brand teal */
+.main-footer {
+    background-color: #164F5F !important;
+}
+
+/* Hero primary button to brand green */
+.hero-btn .btn-default {
+    background-color: #6B9B37 !important;
+    border-color: #6B9B37 !important;
+}
+
+/* Project/Service icons and buttons to brand green */
+.btn-default,
+.service-btn a,
+.project-btn a {
+    background-color: #6B9B37 !important;
+}
+
+.btn-default:hover {
+    background-color: #164F5F !important;
+}
